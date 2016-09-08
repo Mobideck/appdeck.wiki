@@ -1,5 +1,10 @@
 # Changelog
 
+## Beta
+
+* iOS: close popup when needed on app.page.pop()
+* iOS: Hide previous/Next button on PhotoBrowser when only one image
+
 ## 1.7.2
 
 * Add Service API: Send SMS, Email and Open Link.
